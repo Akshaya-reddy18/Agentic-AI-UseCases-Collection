@@ -1,0 +1,1 @@
+# Implementation for legal_document_analyzer\ndef main(): pass
